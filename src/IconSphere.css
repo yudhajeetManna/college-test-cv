@@ -1,0 +1,60 @@
+.icon-sphere-container {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    margin-bottom: 2rem;
+    perspective: 1000px;
+}
+
+.sphere-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+}
+
+.sphere-tag {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform-style: preserve-3d;
+    backface-visibility: hidden;
+    will-change: transform, opacity;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: default;
+    transition: color 0.3s ease;
+}
+
+.sphere-tag i {
+    font-size: 2.5rem;
+    color: var(--text-secondary);
+    margin-bottom: 5px;
+    transition: all 0.3s ease;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+}
+
+.sphere-tag span {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    white-space: nowrap;
+}
+
+.sphere-tag:hover i {
+    color: var(--text-primary);
+    transform: scale(1.2);
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.4);
+}
+
+.sphere-tag:hover span {
+    opacity: 1;
+    color: var(--text-primary);
+}
