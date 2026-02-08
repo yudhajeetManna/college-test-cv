@@ -136,11 +136,8 @@ function App() {
                 <div className="container hero-content">
                     <span className="greeting">Hello, I'm</span>
                     <h1 className="hero-title">Yudhajeet</h1>
-                    <p className="hero-subtitle">Cloud & Web Developer <span className="divider">|</span> AWS <span className="divider">|</span> MERN <span className="divider">|</span> Automation</p>
-                    <div className="hero-btns">
-                        <a href="#projects" className="btn btn-primary">View Work</a>
-                        <a href="#contact" className="btn btn-outline">Let's Talk</a>
-                    </div>
+                    <p className="hero-subtitle">Cloud & Web Developer <span className="divider">|</span> AWS <span className="divider">|</span> Automation</p>
+
                 </div>
                 <div className="scroll-down">
                     <div className="mouse">
@@ -296,11 +293,11 @@ function App() {
                             <i className="fas fa-envelope"></i>
                             <span>yudhajeetmanna91@gmail.com</span>
                         </a>
-                        <a href="https://linkedin.com/in/yourname" target="_blank" className="contact-item">
+                        <a href="https://www.linkedin.com/in/yudhajeet-manna" target="_blank" className="contact-item">
                             <i className="fab fa-linkedin"></i>
                             <span>LinkedIn</span>
                         </a>
-                        <a href="https://github.com/yourusername" target="_blank" className="contact-item">
+                        <a href="https://github.com/yudhajeetManna" target="_blank" className="contact-item">
                             <i className="fab fa-github"></i>
                             <span>GitHub</span>
                         </a>
